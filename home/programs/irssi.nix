@@ -1,0 +1,3 @@
+{
+  programs.irssi.enable = true;
+}

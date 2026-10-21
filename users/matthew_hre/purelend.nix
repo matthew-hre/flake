@@ -48,6 +48,7 @@ in {
     ../../home/shell/ghostty.nix
     ../../home/editors/language-servers.nix
     ../../home/editors/helix
+    ../../home/programs/herdr.nix
   ];
 
   targets.genericLinux.enable = true;

@@ -21,11 +21,12 @@
       '';
   });
 in {
+  programs.git.ignores = [".claude/settings.local.json"];
+
   home.packages =
     (with agents; [
       cursor-agent
       claude-code
-      claude-desktop
       agentAlias
       amp
       crush

@@ -1,5 +1,6 @@
 {
   imports = [
+    ../../home/programs/irssi.nix
     ../../home/programs/sidra.nix
   ];
 
