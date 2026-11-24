@@ -96,6 +96,13 @@
           auto-format = true;
         }
         {
+          name = "json";
+          formatter = {
+            command = "jq";
+            args = ["."];
+          };
+        }
+        {
           name = "html";
           language-servers = [
             "vscode-html-language-server"

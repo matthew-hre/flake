@@ -43,7 +43,7 @@
     };
 
     hunk = {
-      url = "github:modem-dev/hunk";
+      url = "github:modem-dev/hunk/v0.24.1";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
